@@ -1,0 +1,1 @@
+mp_potential_step(Objectheidi.x, Objectheidi.y, .5, true)
